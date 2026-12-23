@@ -1,6 +1,6 @@
 {
   "channel": "stable",
-  "target_ref": "v2.71.0",
-  "target_commit": "7f82fbde4599efe7e4912f57eeb18b2c0d58bc24",
-  "version": "2.71.0"
+  "target_ref": "v2.73.0",
+  "target_commit": "0481f39189351a0f96c520d73b502b5f65185faa",
+  "version": "2.73.0"
 }
